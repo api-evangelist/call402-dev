@@ -64,5 +64,148 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Call402 pay-per-call data tools is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://call402.dev/
+Call402 provides pay-per-call data tools for AI agents, enabling developers to access curated data streams without subscriptions. Users can purchase calls individually or via prepaid keys, paying only for successful requests. The platform offers tools, pricing alerts, demos, and integrates with various AI workflows, emphasizing transparent pricing and no account requirements.
+
+**Areas:** Company · Data · AI · Pay-per-call · Tools
+
+## Call402 pay-per-call data tools on APIs.io
+
+Everything profiled for Call402 pay-per-call data tools is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/call402-dev/](https://apis.io/providers/call402-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [Call402 pay-per-call data tools Alerts API](https://apis.io/apis/call402-dev/call402-dev-alerts-api/) — Ready-made scheduled alerts (tenders, hiring, domain expiry, page change, Form D) on top of watches, billed at the watched tool's price per check.
+- [Call402 pay-per-call data tools Composite packs (prepaid key only) API](https://apis.io/apis/call402-dev/call402-dev-composite-packs-prepaid-key-only-api/) — Composite packs built from several existing tools, paid from a prepaid key. Only delivered parts are charged. No x402.
+- [Call402 pay-per-call data tools Composite tools (prepaid key only) API](https://apis.io/apis/call402-dev/call402-dev-composite-tools-prepaid-key-only-api/) — Combined reports built from several existing tools, paid from a prepaid key. Only successful components are charged. No x402.
+- [Call402 pay-per-call data tools Discovery API](https://apis.io/apis/call402-dev/call402-dev-discovery-api/) — Free endpoints.
+- [Call402 pay-per-call data tools MCP API](https://apis.io/apis/call402-dev/call402-dev-mcp-api/) — Model Context Protocol endpoint.
+- [Call402 pay-per-call data tools Paid tools API](https://apis.io/apis/call402-dev/call402-dev-paid-tools-api/) — One flat price per successful call (x402).
+- [Call402 pay-per-call data tools Prepaid API](https://apis.io/apis/call402-dev/call402-dev-prepaid-api/) — The Prepaid API from Call402 pay-per-call data tools, for prepaid.
+- [Call402 pay-per-call data tools Watches API](https://apis.io/apis/call402-dev/call402-dev-watches-api/) — Scheduled watches billed at the watched tool's existing price per check.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Call402 pay-per-call data tools Agentic Access](https://apis.io/agentic-access/call402-dev/call402-dev-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [SignedReceipt](https://apis.io/schemas/call402-dev/call402-dev-signed-receipt/)
+- [ToolResponse](https://apis.io/schemas/call402-dev/call402-dev-tool-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Call402 Dev Context](https://apis.io/jsonld/call402-dev/call402-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Call402 pay-per-call data tools API Rules](https://apis.io/rules/call402-dev/call402-dev-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Call402 pay-per-call data tools Authentication](https://apis.io/security/call402-dev/call402-dev-authentication/)
+- [Call402 pay-per-call data tools Domain Security](https://apis.io/security/call402-dev/call402-dev-domain-security/)
+- [Call402 pay-per-call data tools Vulnerability Disclosure](https://apis.io/security/call402-dev/call402-dev-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Call402 pay-per-call data tools Plans Pricing](https://apis.io/plans/call402-dev/call402-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://call402.dev/)
+- [Documentation](https://call402.dev/docs/approvals)
+- [Getting started](https://call402.dev/mcp)
+- [API reference](https://api.call402.dev/)
+- [Pricing](https://call402.dev/pricing)
+- [Support](https://call402.dev/support)
+- [Security](https://call402.dev/support#security)
+- [Terms of service](https://call402.dev/terms)
+- [Privacy policy](https://call402.dev/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.1** — strong · rubric 0.46.0 · scored 2026-12-31
+
+| Facet | Score |
+|---|---|
+| Discoverability | 80.4 |
+| Contract quality | 66.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 50.5 |
+| Access clarity | 48.5 |
+
+**Agent readiness 65.4** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 27.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/call402-dev/](https://apis.io/providers/call402-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Call402 pay-per-call data tools: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/call402-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
